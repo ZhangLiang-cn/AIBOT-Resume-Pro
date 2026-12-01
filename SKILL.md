@@ -53,7 +53,7 @@ python scripts/resume_tool.py export "resume.json" --ledger "ledger.csv" --claim
 python scripts/resume_tool.py export "resume.json" --draft --out "draft" --formats docx,pdf
 ```
 
-无 JD 时省略 `--jd`。非零退出码不宣称成功。草稿文件名与正文均含草稿标记。若成品闸门失败，先修复或交草稿，不用旧脚本绕过。直接 Word 转 PDF 用 `scripts/docx_to_pdf.py`（需要 LibreOffice；不静默替换版式）。版本命令参见 README。
+无 JD 时省略 `--jd`。非零退出码不宣称成功。草稿文件名与正文均含草稿标记。若成品闸门失败，先修复或交草稿，不用旧脚本绕过。直接 Word 转 PDF 用 `scripts/docx_to_pdf.py`（需要 LibreOffice；不静默替换版式）。版本命令参见 `references/scripts-guide.md`。
 
 ## 5. 按需阅读
 
