@@ -18,7 +18,7 @@
 ## 当前 GitHub 源码
 已将技能入口、核心 Python 脚本、数据 Schema、虚构样例、HTML 版式模板、使用文档、测试和许可声明提交至 `main`。
 
-GitHub Actions 工作流已加入 Python 3.11 / 3.12 测试和 WorkBuddy ZIP 打包任务。请以仓库 Actions 页面中的实际运行结果作为云端验收依据。
+GitHub Actions 最新运行（2026-12-01，run `46566173997`）通过：Python 3.11、Python 3.12 均完成依赖安装、编译检查、8 项自测和 doctor；WorkBuddy ZIP 打包与 Artifact 上传也成功。 [查看运行记录](https://github.com/ZhangLiang-cn/AIBOT-Resume-Pro/actions/runs/46566173997)。
 
 ## 尚未验收
 - 真实 WorkBuddy 客户端导入、运行和商店审核；
