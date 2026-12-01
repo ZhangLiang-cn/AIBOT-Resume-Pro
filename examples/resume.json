@@ -1,0 +1,14 @@
+{
+  "name": "示例用户（虚构）",
+  "positioning": "企业软件实施与交付",
+  "contact": {"email": "example@example.invalid", "city": "示例城市"},
+  "sections": [
+    {"type":"experience","title":"工作经历","items":[
+      {"title":"示例科技公司","subtitle":"软件实施工程师","dates":"2023.01–2025.12","bullets":[
+        "梳理采购审批流程，协助研发复现问题并完成验证。",
+        "整理培训材料及验收清单，支持业务上线。"
+      ]}
+    ]},
+    {"type":"skills","title":"专业技能","items":["SQL、需求分析、系统联调"]}
+  ]
+}
