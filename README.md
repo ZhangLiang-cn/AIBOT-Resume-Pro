@@ -11,7 +11,7 @@
 [![WorkBuddy](https://img.shields.io/badge/适配-WorkBuddy-176A95?style=flat-square)](SKILL.md)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-176A95?style=flat-square)](requirements.txt)
 [![Version](https://img.shields.io/badge/源码版本-v2.0.2-176A95?style=flat-square)](SKILL.md)
-[![Tests](https://img.shields.io/badge/本地自测-8%2F8-21835D?style=flat-square)](tests/selftest.py)
+[![CI](https://img.shields.io/badge/CI-Passing-21835D?style=flat-square)](https://github.com/ZhangLiang-cn/AIBOT-Resume-Pro/actions)
 
 [产品能力](#产品定位) · [源码结构](#源码结构) · [安装与运行](#安装与运行) · [测试](#测试与验收) · [许可](#许可与来源)
 
