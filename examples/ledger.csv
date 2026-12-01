@@ -1,0 +1,8 @@
+category,claim,confirmed_on,evidence_id,notes,source_locator,source_path,status
+synthetic,企业软件实施与交付,2026-11-26,E1,虚构测试数据，不代表真实用户,field 1,synthetic example,user-confirmed
+synthetic,示例科技公司,2026-11-26,E2,虚构测试数据，不代表真实用户,field 2,synthetic example,user-confirmed
+synthetic,软件实施工程师,2026-11-26,E3,虚构测试数据，不代表真实用户,field 3,synthetic example,user-confirmed
+synthetic,2023.01–2025.12,2026-11-26,E4,虚构测试数据，不代表真实用户,field 4,synthetic example,user-confirmed
+synthetic,梳理采购审批流程，协助研发复现问题并完成验证。,2026-11-26,E5,虚构测试数据，不代表真实用户,field 5,synthetic example,user-confirmed
+synthetic,整理培训材料及验收清单，支持业务上线。,2026-11-26,E6,虚构测试数据，不代表真实用户,field 6,synthetic example,user-confirmed
+synthetic,SQL、需求分析、系统联调,2026-11-26,E7,虚构测试数据，不代表真实用户,field 7,synthetic example,user-confirmed
