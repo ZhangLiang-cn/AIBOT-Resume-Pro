@@ -1,0 +1,8 @@
+claim_status,claim_text,evidence_ids,notes,output_file
+ready,企业软件实施与交付,E1,synthetic,resume-final
+ready,示例科技公司,E2,synthetic,resume-final
+ready,软件实施工程师,E3,synthetic,resume-final
+ready,2023.01–2025.12,E4,synthetic,resume-final
+ready,梳理采购审批流程，协助研发复现问题并完成验证。,E5,synthetic,resume-final
+ready,整理培训材料及验收清单，支持业务上线。,E6,synthetic,resume-final
+ready,SQL、需求分析、系统联调,E7,synthetic,resume-final
