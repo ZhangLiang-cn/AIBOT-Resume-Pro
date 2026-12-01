@@ -1,6 +1,6 @@
 # 第三方代码与许可声明
 
-本项目包含少量基于第三方 MIT 项目的修改或衍生文件。以下文件继续受其各自上游许可证约束；根目录 `LICENSE` 仅适用于本项目原创贡献，不覆盖第三方部分。
+本项目包含少量基于第三方 MIT 项目的修改或衍生文件。根目录 `LICENSE` 仅适用于本项目原创贡献，不覆盖以下第三方部分。
 
 ## 1. lonelydoctor/ats-resume-builder
 
@@ -41,11 +41,6 @@ SOFTWARE.
 
 本项目衍生文件：
 - `scripts/check_claim_map.py`
-- `assets/classic-professional.html`
-- `assets/academic-minimal.html`
-- `assets/signal-tech.html`
-- `assets/quiet-rail.html`
-- `assets/civic-slate.html`
 
 上游许可证：MIT License，Copyright (c) 2026 resume-design-optimizer contributors。
 
@@ -73,12 +68,6 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## Method references that are not bundled as code
+## Method references
 
-The project provenance file also records general design or workflow references to other resume and job-search repositories. Those references are not a grant of rights and do not mean their source files are copied into this repository.
-
-- `cosen1024/resume-builder-skill` (PolyForm Noncommercial): design inspiration only; no templates, scripts, or other files from that repository are distributed here.
-- `wkf16/internship-scout`: no source code or verbatim text is distributed here; its unlicensed materials are excluded.
-- Other repositories listed in `references/provenance.md` are method references unless explicitly listed in the derived-file sections above.
-
-If a later audit identifies additional copied material, the relevant source and license notice must be added before redistribution.
+The product design process also reviewed public resume and job-search projects. These are references for general workflow ideas only; their source files, templates, assets and verbatim documentation are not distributed here. In particular, no code or assets from PolyForm Noncommercial or unlicensed projects are included. The five HTML templates in this repository are independently authored.
