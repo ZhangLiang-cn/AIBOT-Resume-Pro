@@ -1,0 +1,7 @@
+{
+  "requirements": [
+    {"id":"R1","requirement":"需求分析","terms":["需求分析","需求梳理"],"weight":3,"hard":true},
+    {"id":"R2","requirement":"SQL","terms":["SQL"],"weight":2},
+    {"id":"R3","requirement":"Python","terms":["Python"],"weight":1}
+  ]
+}
