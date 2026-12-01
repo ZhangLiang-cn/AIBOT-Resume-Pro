@@ -168,7 +168,7 @@ def main():
     args=ap.parse_args()
     try:
         if args.cmd=='doctor':
-            result={'python':sys.version.split()[0],'modules':{m:bool(importlib.util.find_spec(m)) for m in ('jsonschema','docx','pymupdf','pdfplumber','fpdf')},'note':'不自动安装依赖。按 README 在虚拟环境安装。'}
+            result={'python':sys.version.split()[0],'modules':{m:bool(importlib.util.find_spec(m)) for m in ('jsonschema','docx','pymupdf','pdfplumber')},'note':'不自动安装依赖。按 README 在虚拟环境安装。'}
         else:
             data=validate(read_json(args.resume))
             if args.cmd=='validate': result={'valid':True,'statements':len(statements(data))}
