@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/ZhangLiang-cn/AIBOT-Resume-Pro/blob/main/assets/resume.schema.json",
+  "title": "简历 JSON",
+  "description": "WorkBuddy 2.0 新任务统一数据契约；使用 resume_tool.py 校验与导出。",
+  "type": "object",
+  "required": ["name", "sections"],
+  "properties": {
+    "name": {"type": "string", "description": "姓名"},
+    "positioning": {"type": "string", "description": "一句话定位：我是谁、能干什么"},
+    "contact": {
+      "type": "object",
+      "properties": {
+        "phone": {"type": "string"}, "email": {"type": "string"}, "wechat": {"type": "string"},
+        "city": {"type": "string"}, "github": {"type": "string"}, "portfolio": {"type": "string"},
+        "linkedin": {"type": "string"}, "website": {"type": "string"}, "whatsapp": {"type": "string"}
+      },
+      "additionalProperties": false
+    },
+    "sections": {
+      "type": "array", "minItems": 1,
+      "items": {"$ref": "#/$defs/section"}
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "section": {
+      "type": "object", "required": ["type", "title", "items"],
+      "properties": {
+        "type": {"type": "string", "enum": ["skills", "experience", "education", "projects", "honors", "other"]},
+        "title": {"type": "string"},
+        "items": {"type": "array", "items": {"oneOf": [{"$ref": "#/$defs/entry"}, {"type": "string"}]}}
+      },
+      "additionalProperties": false
+    },
+    "entry": {
+      "type": "object", "required": ["title"],
+      "properties": {
+        "title": {"type": "string"}, "subtitle": {"type": "string"}, "dates": {"type": "string"},
+        "note": {"type": "string"}, "bullets": {"type": "array", "items": {"type": "string"}}
+      },
+      "additionalProperties": false
+    }
+  }
+}
