@@ -6,7 +6,8 @@
 - 源码：已提交核心 Skill 入口、解析、校验、证据门禁、版本管理、Word/PDF/TXT/HTML/Markdown 导出模块。
 - 资源：包含 JSON Schema、五套独立编写的 HTML 模板、示例数据和 WorkBuddy 图标。
 - 许可：原创部分采用 MIT；实际衍生文件按 `THIRD_PARTY_NOTICES.md` 保留上游 MIT 声明。
-- 测试：本地自测 8/8 通过；GitHub Actions 工作流已配置，等待实际运行结果。
+- 测试：本地自测 8/8 通过；GitHub Actions Python 3.11 / 3.12、编译检查、8 项自测和 WorkBuddy ZIP 打包均通过。 [查看 CI](https://github.com/ZhangLiang-cn/AIBOT-Resume-Pro/actions/runs/46566173997)。
+- 构建产物：`AIBOT-Resume-Pro-WorkBuddy-v2.0.2`，GitHub Actions Artifact ID `15448500729`，保留 30 天。
 - WorkBuddy 客户端实机导入：尚未验收。
 
 ## 发布边界
